@@ -2,8 +2,8 @@
 
 **Statistical analysis using one-way ANOVA and UDISE+ 2025–26 school-level data**
 
-**Report contributor:** Bejawada Shekhar (Student ID: 26M1032)  
-**Reported contribution:** Prepared the report  
+**Report author:** Bejawada Shekhar (Student ID: 26M1032)  
+**Work described in revised report:** Report preparation, statistical analysis, visualizations and interpretation  
 **Assignment:** Weekly Statistics Assignment, Week 11
 
 ## Research question
@@ -68,11 +68,11 @@ The 30-school sample produces a larger effect-size estimate than the full data, 
 
 ## Repository materials
 
-This page summarizes the supplied 15-page Week 11 report. The edited PDF is maintained separately; it is **not embedded in this repository page**. The raw CSV files and original Jupyter notebook were **not supplied for this GitHub publication**, so these results are transcribed from the report, not independently rerun.
+This page summarizes the supplied 15-page Week 11 report. The revised 15-page PDF is available as a separate download in the accompanying ChatGPT conversation; the PDF binary has **not yet been uploaded to GitHub**. The raw CSV files and original Jupyter notebook were **not supplied for this GitHub publication**, so these results are transcribed from the report, not independently rerun.
 
 ## Attribution and AI disclosure
 
-The supplied report identifies **Bejawada Shekhar** as responsible for **preparing the report**. The submitted report states that its analysis notebook was drafted with Claude AI assistance and later reviewed and revised; report insights were also refined using AI. This page retains that disclosure rather than implying the computations were independently reproduced here.
+The revised report names **Bejawada Shekhar** as report author and describes report preparation, statistical analysis, visualizations and interpretation. The submitted report states that its analysis notebook was drafted with Claude AI assistance and later reviewed and revised; report insights were also refined using AI. This page retains that disclosure rather than implying the computations were independently reproduced here.
 
 ## Source
 
